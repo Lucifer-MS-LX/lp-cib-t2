@@ -1,0 +1,5 @@
+# Copia este archivo como db.properties (en esta misma carpeta) y coloca tus credenciales locales de MySQL.
+# El archivo db.properties esta ignorado en .gitignore para no subir contraseñas a GitHub.
+db.url=jdbc:mysql://localhost:3306/dbBembos?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=America/Lima
+db.user=root
+db.password=
