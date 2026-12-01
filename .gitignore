@@ -1,0 +1,31 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Archivos compilados
+*.class
+out/
+target/
+build/
+
+# Tomcat (archivos de ejecucion local)
+.smarttomcat/
+conf/
+logs/
+work/
+temp/
+
+# Credenciales y configuraciones locales
+.env
+.env.*
+db.properties
+local.properties
+
+# Documentacion interna de estudio / pruebas locales (se conserva README.md)
+GUIA_IMPLEMENTACION.md
+RESULTADO_PRUEBAS.md
+CHECKLIST_RUBRICA.md
+
+# Archivos temporales de sistema
+.DS_Store
+Thumbs.db
